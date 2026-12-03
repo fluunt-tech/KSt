@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lieschen Müller berät zu interkultureller Kommunikation, beruflicher Integration und internationalen Bildungsprojekten.">
+  <title>Lieschen Müller · Interkulturelle Beratung</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#start">Lieschen Müller<span>.</span></a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#beratung">Beratung</a>
+        <a href="#profil">Über mich</a>
+        <a href="#kontakt" class="nav-contact">Kontakt <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="inhalt">
+    <section class="hero shell" id="start" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> INTERKULTURELLE BERATUNG</p>
+        <h1 id="headline">Verständigung<br>schafft <em>Verbindung.</em></h1>
+        <p class="intro">Ich bin Lieschen Müller. Ich begleite internationale Fachkräfte und unterstütze Bildungseinrichtungen und Unternehmen bei interkultureller Zusammenarbeit und Qualifizierung.</p>
+        <div class="actions">
+          <a class="button" href="#kontakt">Kontakt aufnehmen <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#beratung">Beratung entdecken <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/perspektiven.webp" alt="" width="900" height="1125" fetchpriority="high">
+      </figure>
+    </section>
+    <section class="services" id="beratung" aria-labelledby="services-title">
+      <div class="shell">
+        <p class="eyebrow"><span></span> MEIN ANGEBOT</p>
+        <h2 id="services-title">Wobei ich Sie unterstütze</h2>
+        <div class="cards">
+          <article>
+            <div class="mark mark-dialog" aria-hidden="true"></div>
+            <h3>Interkulturelle<br> Kommunikation</h3>
+            <p>Individuelles Coaching für berufliche Gespräche und sprachliche Anforderungen im internationalen Arbeitsalltag.</p>
+          </article>
+          <article>
+            <div class="mark mark-steps" aria-hidden="true"></div>
+            <h3>Berufliche<br> Integration</h3>
+            <p>Begleitung internationaler Fachkräfte beim Einstieg in den Beruf, mit Erfahrung in der Integration von Pflegefachkräften.</p>
+          </article>
+          <article>
+            <div class="mark mark-project" aria-hidden="true"></div>
+            <h3>Bildung und<br> Projektkoordination</h3>
+            <p>Konzeption und Koordination von Qualifizierungsangeboten für Bildungsträger, Hochschulen und Unternehmen, auch digital und hybrid.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="profile shell" id="profil" aria-labelledby="profile-title">
+      <div>
+        <p class="eyebrow"><span></span> ÜBER MICH</p>
+        <h2 id="profile-title">Lieschen Müller</h2>
+        <p class="intro">Ich bin Bildungs- und Sprachwissenschaftlerin, Bildungsreferentin und Projektmanagerin. Meine Berufs- und Studienjahre in Italien prägen meine Arbeit in internationalen Bildungs- und Arbeitskontexten.</p>
+        <ul class="languages" aria-label="Sprachen">
+          <li>Deutsch</li><li>Italienisch C2</li><li>Englisch C2</li><li>Französisch B2</li><li>Spanisch B2</li>
+        </ul>
+      </div>
+      <div class="experience">
+        <h3>Ausgewählte Stationen</h3>
+        <dl>
+          <div><dt>Seit 2022 · AKI Bildungs GmbH</dt><dd>Bildungsberatung und Coaching für berufliche Integration</dd></div>
+          <div><dt>Seit 2019 · KAT Consulting</dt><dd>Beratung für Bildung und interkulturelle Kommunikation</dd></div>
+          <div><dt>2016–2018 · GEBA mbH</dt><dd>Projektleitung und Sprachcoaching für internationale Pflegefachkräfte</dd></div>
+        </dl>
+        <details>
+          <summary>Abschlüsse und Qualifikationen</summary>
+          <ul>
+            <li>M.A. Romanistik (trilingual) und B.A. Germanistik und italienische Philologie, Universität Münster</li>
+            <li>Studienaufenthalte in Mailand und Modena/Reggio Emilia</li>
+            <li>telc-Prüferin A1–C2, einschließlich DIGItelc</li>
+            <li>BAMF-Zulassung für Integrationskurse und Zusatzqualifizierung für Lehrkräfte in Berufssprachkursen</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+    <section class="contact" id="kontakt" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <div>
+          <p class="eyebrow"><span></span> KONTAKT</p>
+          <h2 id="contact-title">Was möchten Sie<br>gemeinsam angehen?</h2>
+          <p>Sie können eine Anfrage als Textdatei speichern. Eine Kontaktadresse ist noch nicht hinterlegt.</p>
+        </div>
+        <form id="inquiry">
+          <label for="subject">Thema</label>
+          <input id="subject" name="subject" required maxlength="160" placeholder="z. B. Coaching für internationale Fachkräfte">
+          <label for="message">Ihre Nachricht</label>
+          <textarea id="message" name="message" required rows="4" maxlength="4000"></textarea>
+          <button class="button" type="submit" disabled>Anfrageentwurf speichern <span aria-hidden="true">↓</span></button>
+          <p class="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><a class="brand" href="#start">Lieschen Müller<span>.</span></a><a href="#start">Nach oben ↑</a></footer>
+</body>
+</html>
